@@ -27,3 +27,5 @@ yarn-error.log*
 
 # Claude Code local settings (personal permissions, never commit)
 .claude/settings.local.json
+.vercel
+.env*

@@ -1,0 +1,2 @@
+# Netlify only: the app moved to kampinga.onovaza.com. Vercel ignores this file.
+https://palatki.netlify.app/* https://kampinga.onovaza.com/:splat 301!

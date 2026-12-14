@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://palatki.netlify.app/sitemap.xml
+Sitemap: https://kampinga.onovaza.com/sitemap.xml
