@@ -28,7 +28,8 @@ export type UiKey =
   | 'sectionComplete'
   | 'emptyState.title'
   | 'emptyState.message'
-  | 'emptyState.action';
+  | 'emptyState.action'
+  | 'hubLink';
 
 const UI: Record<Locale, Record<UiKey, string>> = {
   bg: {
@@ -61,6 +62,7 @@ const UI: Record<Locale, Record<UiKey, string>> = {
     'emptyState.title': 'Всичко е в раницата',
     'emptyState.message': 'Няма оставащи артикули. Покажи всички, за да прегледаш списъка отново.',
     'emptyState.action': 'Покажи всички',
+    'hubLink': 'Още онова за… на onovaza.com',
   },
   en: {
     'app.title': "Ceko's Camping Checklist",
@@ -92,6 +94,7 @@ const UI: Record<Locale, Record<UiKey, string>> = {
     'emptyState.title': 'Everything is in the backpack',
     'emptyState.message': 'No items left to pack. Switch to “All” to review the full list.',
     'emptyState.action': 'Show all',
+    'hubLink': 'More онова за… at onovaza.com',
   },
 };
 

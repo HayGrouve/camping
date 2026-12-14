@@ -141,6 +141,13 @@ function App() {
             )}
           </div>
         </main>
+
+        {/* The way back to the hub with the other онова за apps */}
+        <footer className={styles.footer}>
+          <a className={styles.hubLink} href='https://onovaza.com/'>
+            {t('hubLink')}
+          </a>
+        </footer>
       </div>
 
       <Footer />
