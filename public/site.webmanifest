@@ -1,6 +1,7 @@
 {
-  "name": "Ceko's Camping Checklist",
-  "short_name": "Palatki",
+  "name": "Списък за къмпинг",
+  "short_name": "Къмпинга",
+  "lang": "bg",
   "icons": [
     {
       "src": "/android-chrome-192x192.png",

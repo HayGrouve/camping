@@ -8,7 +8,7 @@
     agent-browser screenshot public/og-image.png
   The old sharp-based generator could not load the web fonts, hence the browser render.
 -->
-<html lang="en">
+<html lang="bg">
   <head>
     <meta charset="utf-8" />
     <title>OG image template</title>
@@ -25,6 +25,23 @@
         font-weight: 1 1000;
         src: url('../node_modules/@fontsource-variable/sofia-sans/files/sofia-sans-latin-wght-normal.woff2')
           format('woff2');
+      }
+
+      /* Cyrillic halves of the same fonts; the browser picks them by unicode-range */
+      @font-face {
+        font-family: 'Sofia Sans Condensed';
+        font-weight: 1 1000;
+        src: url('../node_modules/@fontsource-variable/sofia-sans-condensed/files/sofia-sans-condensed-cyrillic-wght-normal.woff2')
+          format('woff2');
+        unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+      }
+
+      @font-face {
+        font-family: 'Sofia Sans';
+        font-weight: 1 1000;
+        src: url('../node_modules/@fontsource-variable/sofia-sans/files/sofia-sans-cyrillic-wght-normal.woff2')
+          format('woff2');
+        unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
       }
 
       * {
@@ -85,8 +102,8 @@
   <body>
     <div class="card">
       <div class="accent"></div>
-      <h1>Ceko's Camping Checklist</h1>
-      <p>Phone-friendly packing checklist with progress tracking.</p>
+      <h1>Списък за къмпинг</h1>
+      <p>Всичко за палатката, отметнато едно по едно, преди да тръгнеш.</p>
     </div>
   </body>
 </html>
